@@ -1,96 +1,96 @@
 {
-  "updated_at": "2026-12-04T10:44:08+08:00",
+  "updated_at": "2026-12-05T17:45:59+08:00",
   "scope": "bluetooth_earbuds",
   "items": [
     {
-      "title": "CNET Reviews Plaud One AI Note-Taking Earbuds: Call Recording Works, Controls Need Refining",
-      "summary": "CNET's December 3 review says Plaud One earbuds reliably capture both sides of calls and its companion AI produces transcripts and summaries. The 229-dollar Explorer Edition also requires transcription credits, and the reviewer found the force-sensor controls fiddly.",
-      "source": "CNET",
-      "url": "https://www.cnet.com/tech/mobile/plaud-one-ai-earbuds-review/",
+      "title": "Xiaomi Clip review: comfortable open-ear buds with strong battery but weak calls",
+      "summary": "Tom's Guide praised the Xiaomi Clip open-ear earbuds for all-day comfort, good sound and up to 38 hours of combined battery life. The review criticized noticeable sound leakage, poor call quality and a companion app without EQ controls, and noted the buds are not officially sold in the U.S.",
+      "source": "Tom's Guide",
+      "url": "https://www.tomsguide.com/audio/earbuds/xiaomi-clip-review",
+      "date": "2026-12-05",
+      "importance": "high",
+      "news_date": "2026-12-05"
+    },
+    {
+      "title": "JBL Tune Buds 3 translucent edition goes on sale in China at CNY 729",
+      "summary": "JBL launched a translucent version of its Tune Buds 3 true wireless earbuds in China, with sales starting December 3 on JD.com at CNY 729. The model keeps 10mm drivers, adaptive noise cancellation, Personi-Fi 3.0, Bluetooth 6.0 and up to 48 hours of total playback.",
+      "source": "Mobile Maniya",
+      "url": "https://mobilemaniya.com/jbl-tune-buds-3-full-specification-price-in-china",
+      "date": "2026-12-04",
+      "importance": "medium",
+      "news_date": "2026-12-04"
+    },
+    {
+      "title": "Plaud One AI earbuds review: $229 open-fit buds built around meeting recording",
+      "summary": "Meridian reviewed the Plaud One AI earbuds, which use open-fit buds for call recording and a charging case with a speaker and microphone for in-person meetings. A built-in 4G e-SIM covers at least 80 countries, while the review questions whether the $229 product can compete as everyday earbuds rather than just an AI recorder.",
+      "source": "Meridian",
+      "url": "https://meridian.news/p/7550941634347812048",
       "date": "2026-12-03",
-      "news_date": "2026-12-03",
-      "importance": "high"
+      "importance": "high",
+      "news_date": "2026-12-03"
     },
     {
-      "title": "SoundGuys Community: OnePlus Buds 4 Owners Praise Battery and Noise Cancelling, Flag Fit Trade-offs",
-      "summary": "A December 3 owner review on SoundGuys rates the OnePlus Buds 4 at 8 out of 10, citing ten-hour battery life and strong noise cancelling. The reviewer says the fit can dig in against a pillow or loosen during workouts.",
-      "source": "SoundGuys",
-      "url": "https://www.soundguys.com/community/products/oneplus-buds-4/51561cb5-184e-41d0-b6df-67f3df359a21",
+      "title": "HAMMER Airflow Go TWS earbuds launch in India with 80-hour battery life",
+      "summary": "HAMMER launched the Airflow Go true wireless earbuds in India at INR 649, featuring 13mm titanium drivers, environmental noise cancellation, dual MEMS microphones and a 40ms low-latency gaming mode. The company claims up to 80 hours of total playback with the charging case.",
+      "source": "PCQuest",
+      "url": "https://www.pcquest.com/news/hammer-airflow-go-tws-earbuds-launch-12862044/amp",
       "date": "2026-12-03",
-      "news_date": "2026-12-03",
-      "importance": "low"
+      "importance": "medium",
+      "news_date": "2026-12-03"
     },
     {
-      "title": "Nothing Ear (note) AI Earbuds Set for December 8 Debut With Meeting Recording and Transcripts",
-      "summary": "Gizmochina's December 1 roundup says Nothing has confirmed the Ear (note) will launch on December 8 with a RECORD key on an aluminum case and an app that transcribes calls and meetings. Pricing, battery life and launch markets remain unannounced.",
-      "source": "Gizmochina",
-      "url": "https://www.gizmochina.com/2026/12/01/nothing-ear-note-everything-we-know",
-      "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "high"
+      "title": "Noise Master Buds Open Copper edition goes on sale in India",
+      "summary": "Noise introduced a Copper finish for its open-ear clip-on Master Buds Open in India, with Bose-tuned acoustics and a pre-order pass that lowers the effective price to under INR 8,000. The 5.5-gram earbuds use a 10.8mm driver, Bluetooth 5.4 and four-microphone ENC, with up to 28 hours of combined playback.",
+      "source": "Unbox Daily HQ",
+      "url": "https://unboxdailyhq.com/copper-edition-master-buds-open-goes-on-sale-in-india",
+      "date": "2026-12-03",
+      "importance": "medium",
+      "news_date": "2026-12-03"
     },
     {
-      "title": "vivo Launches Buds Clip Open-Ear Earbuds and Buds Ultra TWS Earbuds in Taiwan",
-      "summary": "King of Computer Media reports vivo Taiwan put the 5.2-gram Buds Clip open-ear earbuds on sale December 1 at NT$6,990, with a 12mm dual-voice-coil driver and 42-hour total battery. The flagship Buds Ultra, pairing an 11mm dynamic driver with a Knowles balanced armature and LDAC, follows in January 2027.",
+      "title": "Noise expands audio lineup with Master Buds Open as open-ear TWS adoption rises",
+      "summary": "StartupLanes reported that Noise launched its Bose-tuned Master Buds Open clip-on earbuds as open-ear TWS gains traction in India and globally. The article cites strong year-on-year growth in open TWS shipments during early 2026 and notes that mainstream brands such as Samsung and Xiaomi have entered the category.",
+      "source": "StartupLanes",
+      "url": "https://www.startuplanes.com/post/audio-brand-noise-expands-portfolio-with-launch-of-master-buds-open",
+      "date": "2026-12-02",
+      "importance": "high",
+      "news_date": "2026-12-02"
+    },
+    {
+      "title": "vivo launches Buds Clip open-ear earbuds and Buds Ultra TWS in Taiwan",
+      "summary": "vivo launched three audio products in Taiwan on December 1, including the open-ear clip-on Buds Clip at NT$6,990 and the flagship true wireless Buds Ultra due in January 2027 at the same price. The Buds Clip weighs 5.2 grams per side, uses a 12mm dual-voice-coil driver and offers up to 42 hours of total battery life.",
       "source": "King of Computer Media",
       "url": "https://en.kocpc.com.tw/archives/28464",
       "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "high"
+      "importance": "high",
+      "news_date": "2026-12-01"
     },
     {
-      "title": "Cleer Bridge Clip-On Open-Ear Earbuds Launch at 159.99 Dollars With aptX Lossless",
-      "summary": "OHHIFI reports Cleer's first clip-on earbuds went on sale November 23 at 159.99 dollars, with a 12mm titanium driver, Dolby Audio, Bluetooth 6.0 and a 23-hour total battery. The price undercuts Samsung's Galaxy Buds On and Bose's Ultra Open Earbuds while adding aptX Lossless support.",
-      "source": "OHHIFI",
-      "url": "https://www.ohhifi.com/cleer-bridge-clip-on-earbuds",
-      "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "high"
-    },
-    {
-      "title": "Trusted Reviews Updates Best Wireless Earbuds Guide for December 2026",
-      "summary": "Trusted Reviews' December 1 update names Sony WF-1000XM6 the best overall wireless earbuds and promotes Bose Ultra Open Earbuds 2nd Gen to its clip-on pick. The guide also lists Shokz OpenFit Pro for open-ear listening and Samsung Galaxy Buds 4 Pro for Galaxy phone users.",
-      "source": "Trusted Reviews",
-      "url": "https://www.trustedreviews.com/best/true-wireless-earbuds-3442893",
-      "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "medium"
-    },
-    {
-      "title": "TechRadar Tracks Post-Cyber Monday AirPods Deals as AirPods 5 Hold at 129 Pounds",
-      "summary": "TechRadar's December 1 deals roundup says AirPods Pro 3 remain discounted at 174 pounds in the UK while the newer AirPods 5 sit at 129 pounds. The outlet notes the AirPods 5 more open-ear design as a reason to consider the base model.",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/airpods-cyber-tuesday-2026-dec-1",
-      "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "medium"
-    },
-    {
-      "title": "Google Ends US Pixel Buds Sale With Pixel Buds Pro 2 at 169 Dollars and Buds 2a at 99 Dollars",
-      "summary": "AndroidPure reports the Google Store Black Friday pricing on Pixel Buds Pro 2 and Pixel Buds 2a ended December 1. The Pro 2 bundles active noise cancelling, Gemini support and up to 30 hours of battery with the case.",
-      "source": "AndroidPure",
-      "url": "https://www.androidpure.com/pixel-buds-pro-2-buds-2a-google-store-deal",
-      "date": "2026-12-01",
-      "news_date": "2026-12-01",
-      "importance": "medium"
-    },
-    {
-      "title": "BWOO Analysis: Open-Ear OWS Shipments Up 12 Percent in Q2 2026 as Clip-Ons Take 61 Percent Share",
-      "summary": "A November 30 BWOO analysis cites Omdia data showing 11.1 million open wireless stereo earbuds shipped in Q2 2026, up 12 percent year over year and 13.5 percent of total TWS volume. Clip-on designs made up 61 percent of OWS shipments, and the article urges distributors to test fit, leakage and call quality before stocking.",
+      "title": "OWS shipments reach 11.1 million units and 13.5% of TWS market in Q2 2026",
+      "summary": "BWOO cited Omdia data showing global open wireless stereo shipments reached 11.1 million units in the second quarter of 2026, up 12% year over year and representing 13.5% of total TWS shipments. Clip-on designs accounted for 61% of OWS shipments, and the article urges distributors to test comfort, stability, leakage and call quality before stocking the category.",
       "source": "BWOO",
       "url": "https://www.bwoohk.com/blog/headphone/open-ear-earbuds-ows-market-trends-b2b-2026.html",
       "date": "2026-11-30",
-      "news_date": "2026-11-30",
-      "importance": "high"
+      "importance": "high",
+      "news_date": "2026-11-30"
     },
     {
-      "title": "MyChooz Ranks 20 True Wireless Earbuds for 2026, Led by Galaxy Buds 4 Pro",
-      "summary": "MyChooz's November 28 ranking puts Samsung Galaxy Buds 4 Pro first overall, Technics EAH-AZ100 second for sound and AirPods Pro 3 as its iPhone pick. The guide compares codecs, battery life and price across 20 in-ear TWS models.",
-      "source": "MyChooz",
-      "url": "https://mychooz.com/en/ratings/best-wireless-earbuds-for-sound-and-calls-v1-10-127830",
-      "date": "2026-11-28",
-      "news_date": "2026-11-28",
-      "importance": "medium"
+      "title": "Apple adds (RED) AirPods Pro 3 with wrist strap to five-product limited edition",
+      "summary": "Apple announced five new (RED) products, including AirPods Pro 3 bundled with a (RED) wrist strap at $269 and engraved on the charging case. The collection went on sale in early December, with part of the proceeds supporting the Global Fund's work against HIV and AIDS.",
+      "source": "MacRumors",
+      "url": "https://macrumors.com/2026/11/30/apple-announces-five-new-red-products",
+      "date": "2026-11-30",
+      "importance": "medium",
+      "news_date": "2026-11-30"
+    },
+    {
+      "title": "Nothing releases first official images of Ear (note) AI notetaker earbuds",
+      "summary": "Nothing published the first official images of Ear (note), its AI notetaker earbuds launching on December 8. The product can transcribe and summarize in-person conversations, calls and online meetings, supports Hi-Res Audio, and pairs with an aluminum case featuring Talk and Record buttons.",
+      "source": "GSMArena",
+      "url": "https://m.gsmarena.com/nothing_releases_new_images_of_the_ear_note_ai_notetaker_earbuds-news-75643.php",
+      "date": "2026-11-26",
+      "importance": "critical",
+      "news_date": "2026-11-26"
     }
   ]
 }
