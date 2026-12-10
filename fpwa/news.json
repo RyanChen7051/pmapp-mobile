@@ -1,96 +1,96 @@
 {
-  "updated_at": "2026-12-09T08:48:25+08:00",
+  "updated_at": "2026-12-10T08:50:31+08:00",
   "scope": "bluetooth_earbuds",
   "items": [
     {
-      "title": "Nothing Launches Ear (note) Wireless Earbuds With Recording Case and AI Note-Taking",
-      "summary": "Nothing has launched the Ear (note), a USD 199 pair of true wireless earbuds whose aluminum charging case doubles as a standalone meeting recorder. The case stores up to 53 hours of audio and works with the Essential app for transcription, summaries and speaker labeling. Each bud pairs an 11mm dynamic driver with a 4mm balanced armature and supports LDAC and adaptive noise cancellation.",
-      "source": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/Nothing-launches-Ear-note-with-a-16-feet-AI-recorder-built-into-the-case.1471989.0.html",
-      "date": "2026-12-08",
-      "importance": "critical",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "Nothing Ear Note Brings ElevenLabs Transcription and Granola Sync to Earbuds",
-      "summary": "Beebom details the Ear Note's AI feature set, including a red Record button on the case, ElevenLabs Scribe 3 transcription and direct syncing of transcripts to Granola. The earbuds carry 11mm drivers, LDAC and Hi-Res Wireless support, and Nothing rates battery life at 10 hours per charge and 38 hours with the case. The USD 199 launch includes 12 months of Essential Unlimited service.",
-      "source": "Beebom Gadgets",
-      "url": "https://gadgets.beebom.com/news/nothing-ear-note-launched-specifications-features-price",
-      "date": "2026-12-08",
-      "importance": "high",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "AirPods 5 With Wireless Charging Case See First Amazon Price Drop",
-      "summary": "Apple's AirPods 5 with Wireless Charging Case fell to USD 144.99 on Amazon, the first discount since the model launched. The standard AirPods 5 have also dropped to USD 89 from USD 129, while the AirPods Pro 3 remain at an all-time low of USD 149. Both AirPods 5 variants include active noise cancellation.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/08/airpods-5-wireless-price-drop",
-      "date": "2026-12-08",
-      "importance": "high",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "Samsung Rolls Out Security and Stability Updates for Galaxy Buds 3 and Buds 4",
-      "summary": "Samsung has begun rolling out firmware updates for the Galaxy Buds 3 and Galaxy Buds 4 in South Korea. The changelog cites stabilization code and security fixes, with firmware R530XXU0AZK1 for the Buds 3 and R540XXU0AZK2 for the Buds 4. The Pro models are not included in this rollout.",
-      "source": "SamMobile",
-      "url": "https://www.sammobile.com/news/galaxy-buds-3-buds-4-get-new-updates/",
-      "date": "2026-12-08",
-      "importance": "medium",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "JLab True Wireless Earbuds Go on Sale From USD 25 for Last-Minute Gifts",
-      "summary": "TechRadar highlights Best Buy discounts on several JLab true wireless earbuds, including the Go Air Pop at USD 24.99 and JBuds Mini at USD 29.99. The JLab Epic Air Sport ANC falls to USD 74.99 and offers noise cancellation, high-res audio and up to 56 hours of battery with its case. The article frames the deals as budget gift options.",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/audio/earbuds-airpods/still-looking-for-a-last-minute-christmas-gift-these-jlab-earbuds-start-at-just-usd25-and-offer-impressive-features-for-the-price",
-      "date": "2026-12-08",
-      "importance": "medium",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "Technics EAH-AZ100 Earbuds Hit a New Low Price of GBP 179",
-      "summary": "The five-star Technics EAH-AZ100 true wireless earbuds have dropped to GBP 179 at Amazon, a reduction of GBP 80 and the lowest price the site has recorded. What Hi-Fi? praises the model's magnetic fluid driver, three-way Bluetooth multipoint, LDAC support and 10 hours of playback with noise cancellation. The deal arrives ahead of Christmas.",
-      "source": "What Hi-Fi?",
-      "url": "https://www.whathifi.com/headphones/wireless-earbuds/shopping-for-an-audio-enthusiast-these-five-star-technics-earbuds-have-just-reached-a-new-low-price",
-      "date": "2026-12-08",
-      "importance": "medium",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "UK Earbuds Shortlist Ranks AirPods Pro 3, Pixel Buds 2a and Soundcore P31i",
-      "summary": "iTechDeals UK checked Amazon UK prices on 8 December and ranked five current true wireless models by phone compatibility and budget. The AirPods Pro 3 lead for iPhone at about GBP 189, the Pixel Buds 2a at GBP 79 suit Android users, and the Soundcore P31i at GBP 27.99 is the cheapest model with adaptive noise cancellation. The site notes it did not personally test the products.",
-      "source": "iTechDeals UK",
-      "url": "https://itechdeals.co.uk/top-5-wireless-earbuds-uk-2026/",
-      "date": "2026-12-08",
-      "importance": "medium",
-      "news_date": "2026-12-08"
-    },
-    {
-      "title": "Long-Term AirPods 4 Owner Report Flags Harsh Treble and Weak Noise Cancellation",
-      "summary": "A SoundGuys community owner who has used AirPods 4 for six to twelve months reports daily use but says the sound has a harsh V-shaped EQ with audible distortion even at half volume. The owner also rates real-world noise cancellation worse than expected and says they would not buy the earbuds again. SoundGuys' own lab data lists five-hour battery life and a 6.4 overall score.",
-      "source": "SoundGuys",
-      "url": "https://www.soundguys.com/community/products/apple-airpods-4/096c4cdb-8f64-4d3d-9770-2b270b8122ef",
-      "date": "2026-12-07",
-      "importance": "medium",
-      "news_date": "2026-12-07"
-    },
-    {
-      "title": "Omdia: Smart Personal Audio Shipments Fell 3 Percent in 3Q26 While Revenue Grew 6 Percent",
-      "summary": "Omdia's 3Q26 market snapshot reports worldwide smart personal audio shipments of 118 million units, down 3 percent year over year, while revenue rose 6 percent. Weak entry-level demand and an Asia Pacific decline weighed on volumes, but higher-value products and wireless headphone demand supported revenue. Omdia expects the global market to contract in 2026 before returning to growth, with TWS still the main long-term driver.",
+      "title": "Omdia: Global TWS Shipments Fall 5.3% in 3Q26 as Open-Ear Devices Grow 16.9%",
+      "summary": "Omdia reports global smart personal audio shipments fell 3.5% year over year to 118.0 million units in 3Q26, with true wireless stereo earbuds down 5.3% as demand for entry-level models under $50 weakened. Open wearable stereo devices grew 16.9% and semi-in-ear models rose 8.5%, while ANC penetration in the semi-in-ear segment climbed from 30% to 59%.",
       "source": "Omdia",
-      "url": "https://omdia.tech.informa.com/om148537/smart-personal-audio-analysis-market-snapshot--3q26",
-      "date": "2026-12-02",
+      "url": "https://omdia.tech.informa.com/pr/2026/dec/global-smart-personal-audio-shipments-fall-in-3q26-as-wireless-headphones-surge-17point1percent",
+      "date": "2026-12-09",
       "importance": "critical",
-      "news_date": "2026-12-02"
+      "news_date": "2026-12-09"
     },
     {
-      "title": "Huawei Sets December 10 Launch for Open-Fit FreeBuds 7 and FreeClip 2 Models",
-      "summary": "Huawei will unveil the FreeBuds 7, described as open-fit noise-canceling earbuds, at a December 10 event in Istanbul alongside seven other products. The company says the new earbuds bring upgrades to design, active noise cancellation, audio quality and call clarity. Huawei also plans to debut the FreeClip 2 Color Play and FreeClip 2S, and says its wireless earbud shipments passed 100 million units by August 2026.",
-      "source": "Yonhap News Agency",
-      "url": "https://en.yna.co.kr/view/RPR20261201005700353",
-      "date": "2026-12-01",
+      "title": "Nothing Ear (note) Launches at $199 with a Recording Charging Case",
+      "summary": "Nothing has officially launched its Ear (note) earbuds at $199 in the US and GBP 179 in the UK, combining an 11mm dynamic driver with a 4mm balanced armature, LDAC support and adaptive ANC up to 45dB. The aluminum case carries microphones and Talk and Record buttons for meetings, with 512MB of storage and 300 free transcription minutes per month through the Essential app.",
+      "source": "Geekman",
+      "url": "https://www.geekman.in/?p=60151",
+      "date": "2026-12-09",
       "importance": "high",
-      "news_date": "2026-12-01"
+      "news_date": "2026-12-09"
+    },
+    {
+      "title": "Nothing Ear (note) vs Apple AirPods Pro 3: Premium Earbuds Comparison",
+      "summary": "Sportskeeda compares the newly launched Nothing Ear (note) with the AirPods Pro 3 across drivers, codecs, noise cancellation, battery life and AI features. The Ear (note) offers LDAC, up to 45dB ANC and Essential-based transcription at $199, while the AirPods Pro 3 provides dynamic head tracking, heart-rate monitoring and an IP57 rating at $249.",
+      "source": "Sportskeeda Tech",
+      "url": "https://tech.sportskeeda.com/wearables/nothing-ear-note-vs-apple-airpods-pro-3-which-one-get",
+      "date": "2026-12-09",
+      "importance": "medium",
+      "news_date": "2026-12-09"
+    },
+    {
+      "title": "Huawei FreeBuds 7 to Debut Globally on December 10 with Adaptive ANC",
+      "summary": "Huawei Central reports that the FreeBuds 7 will receive its global launch on December 10 at the Widen the Wow event in Istanbul. The semi-in-ear open-fit buds weigh 4.3g each and feature adaptive ANC, 24-bit/48kHz lossless audio, head tracking and up to 42 hours of playback with the charging case.",
+      "source": "Huawei Central",
+      "url": "https://www.huaweicentral.com/huawei-freebuds-7-launching-globally-this-thursday",
+      "date": "2026-12-08",
+      "importance": "high",
+      "news_date": "2026-12-08"
+    },
+    {
+      "title": "Samsung Rolls Out First Firmware Update for Galaxy Buds On Clip-On Earbuds",
+      "summary": "Samsung has begun rolling out the first software update for its Galaxy Buds On TWS clip-on earbuds in South Korea. The 9.44MB package, firmware U600XXU0AZK4, brings stability and security fixes, and the Windows Galaxy Buds app now also supports the model.",
+      "source": "SamMobile",
+      "url": "https://sammobile.com/news/first-software-update-galaxy-buds-on-here",
+      "date": "2026-11-27",
+      "importance": "medium",
+      "news_date": "2026-11-27"
+    },
+    {
+      "title": "AirPods 5 Drop to $99 for the First Time on Amazon",
+      "summary": "MacRumors reports that the base AirPods 5, which include active noise cancellation but no wireless charging case, fell to $99 on Amazon from $129. It is the first major discount and a new all-time low for Apple's semi-in-ear model.",
+      "source": "MacRumors",
+      "url": "https://macrumors.com/2026/12/04/airpods-5-drop-to-99",
+      "date": "2026-12-04",
+      "importance": "medium",
+      "news_date": "2026-12-04"
+    },
+    {
+      "title": "Kinoko no Yama Wireless Earbuds Pro Bring Upgraded Hardware and Translation",
+      "summary": "Japanese company Kagomedia has launched a Makuake crowdfunding campaign for the Kinoko no Yama Wireless Earbuds Pro, a chocolate-mushroom-shaped TWS model. It uses a Qualcomm 3040 chipset with Bluetooth 5.3, 10mm drivers, aptX, environmental noise cancellation for calls and AI translation across 144 languages, with 20 hours of total battery life.",
+      "source": "Gizmochina",
+      "url": "https://gizmochina.com/2026/11/30/kinoko-no-yama-wireless-earbuds-pro-launched-specs-price",
+      "date": "2026-11-30",
+      "importance": "medium",
+      "news_date": "2026-11-30"
+    },
+    {
+      "title": "PicksByAudio Updates Its 2026 Wireless Earbuds and IEM Ranking",
+      "summary": "PicksByAudio has refreshed its buying guide with the Sony WF-1000XM5 ranked as the best overall true wireless earbuds and the Technics EAH-AZ100 as the best sounding pair. The guide also scores the AirPods Pro 3, Bose QuietComfort Ultra Earbuds and budget options on sound, build, value and features.",
+      "source": "PicksByAudio",
+      "url": "https://picksbyaudio.com/best-wireless-earbuds",
+      "date": "2026-12-09",
+      "importance": "medium",
+      "news_date": "2026-12-09"
+    },
+    {
+      "title": "Best Clip-On Earbuds 2026: Open-Ear Models Tested and Ranked",
+      "summary": "This roundup ranks clip-on open-ear earbuds including Bose Ultra Open, Sony LinkBuds Clip, Soundcore AeroClip and Shokz OpenDots ONE. It highlights trade-offs in bass output, codec support, battery life and microphone performance across the fast-growing ear-clip category.",
+      "source": "BestTechRadar",
+      "url": "https://besttechradar.com/?p=6591",
+      "date": "2026-12-05",
+      "importance": "medium",
+      "news_date": "2026-12-05"
+    },
+    {
+      "title": "Shokz OpenDots 2 Open-Ear Clip-On Earbuds Listed with 40-Hour Battery",
+      "summary": "SpecPicks has updated its listing for the Shokz OpenDots 2, an open-ear clip-on TWS model weighing 6.4g per bud. Specifications include dual 11.8mm drivers with Dolby Audio, a three-microphone array with a bone-conduction mic, Bluetooth 6.1 multipoint, IP57 resistance, Qi wireless charging and up to 40 hours of total playback.",
+      "source": "SpecPicks",
+      "url": "https://specpicks.com/product/B0GQ3MD31D",
+      "date": "2026-12-05",
+      "importance": "medium",
+      "news_date": "2026-12-05"
     }
   ]
 }
